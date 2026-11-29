@@ -503,4 +503,5 @@ PoliMillionaire Poliglot is a multi-strategy AI quiz agent. It uses one shared Q
 The result is a complete competition system that can answer text and speech questions across Entertainment, History, Science, Maths, Philosophy/Psychology, and News under timed game conditions.
 
 ## Contributors
-Amirali Askari
+- Amirali Askari
+- Ashkriti Dewan
